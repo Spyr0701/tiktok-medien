@@ -623,6 +623,26 @@
    "format": "fotos",
    "am": "2026-12-09T23:53",
    "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18164069158508290": {
+   "art": "beitrag",
+   "zeit": "2026-12-10T19:10:57+0000",
+   "link": "https://www.instagram.com/p/Dgx38jXJbQX/",
+   "publish_id": "p_inbox_url~v2.7717841321565947926",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-11T01:48",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18116854193244647": {
+   "art": "story",
+   "zeit": "2026-12-10T19:11:27+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4049263844542455779",
+   "publish_id": "p_inbox_url~v2.7717841569893615638",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-11T01:48",
+   "tiktok_status": "SEND_TO_USER_INBOX"
   }
  }
 }
