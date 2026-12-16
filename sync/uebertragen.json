@@ -723,6 +723,53 @@
    "format": "fotos",
    "am": "2026-12-16T04:18",
    "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "17918991480282267": {
+   "art": "story",
+   "zeit": "2026-12-16T17:45:01+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4053569082279735819",
+   "publish_id": "p_inbox_url~v2.7719970522477938710",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-16T19:29",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18047554262832311": {
+   "art": "story",
+   "zeit": "2026-12-16T17:45:02+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4053569082120326140",
+   "publish_id": "p_inbox_url~v2.7719970952859781142",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-16T19:30",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18125921372047467": {
+   "art": "story",
+   "zeit": "2026-12-16T17:45:03+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4053569080778038574",
+   "publish_id": "p_inbox_url~v2.7719971135990925334",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-16T19:30",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18121423361604606": {
+   "art": "story",
+   "zeit": "2026-12-16T17:45:04+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4053569083915548260",
+   "publish_id": "p_inbox_url~v2.7719971169419479062",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-16T19:31",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18124972094468571": {
+   "art": "story",
+   "zeit": "2026-12-16T17:45:05+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4053569087447046211",
+   "status": "fehler",
+   "fehler": "TikTok spam_risk_too_many_pending_share: spam_risk_too_many_pending_share"
   }
  }
 }
