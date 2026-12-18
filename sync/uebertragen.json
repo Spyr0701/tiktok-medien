@@ -810,6 +810,16 @@
    "status": "hochgeladen",
    "am": "2026-12-17T21:52",
    "tiktok_status": "PROCESSING_UPLOAD"
+  },
+  "17877311562644452": {
+   "art": "story",
+   "zeit": "2026-12-18T17:47:34+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4055019831190768159",
+   "publish_id": "p_inbox_url~v2.7720749608272185366",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-18T21:52",
+   "tiktok_status": "SEND_TO_USER_INBOX"
   }
  }
 }
