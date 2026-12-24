@@ -937,6 +937,36 @@
    "link": "https://www.instagram.com/stories/ampullarium.app/4058704348946573742",
    "status": "fehler",
    "fehler": "TikTok spam_risk_too_many_pending_share: spam_risk_too_many_pending_share"
+  },
+  "17891222970502732": {
+   "art": "beitrag",
+   "zeit": "2026-12-24T18:32:14+0000",
+   "link": "https://www.instagram.com/p/DhV2pLaJUqm/",
+   "publish_id": "p_inbox_url~v2.7722988987236894742",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-24T22:43",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18062578796803080": {
+   "art": "story",
+   "zeit": "2026-12-24T11:27:31+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4059177200351157378",
+   "publish_id": "p_inbox_url~v2.7722989098839771158",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-24T22:44",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18130992040855853": {
+   "art": "story",
+   "zeit": "2026-12-24T18:32:36+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4059391152251124474",
+   "publish_id": "p_inbox_url~v2.7722989448618657814",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-24T22:44",
+   "tiktok_status": "SEND_TO_USER_INBOX"
   }
  }
 }
