@@ -1082,6 +1082,27 @@
    "art": "story",
    "zeit": "2026-12-30T14:03:30+0000",
    "link": "https://www.instagram.com/stories/ampullarium.app/4063604361286208524",
+   "status": "fertig",
+   "fehler": "TikTok spam_risk_too_many_pending_share: spam_risk_too_many_pending_share",
+   "publish_id": "p_inbox_url~v2.7725228485903550486",
+   "format": "fotos",
+   "am": "2026-12-30T23:33",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "17998519280850665": {
+   "art": "story",
+   "zeit": "2026-12-30T14:03:53+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4063604555121705871",
+   "publish_id": "p_inbox_url~v2.7725228746017523734",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2026-12-30T23:34",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18002199279107585": {
+   "art": "story",
+   "zeit": "2026-12-30T17:55:45+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4063721288475778092",
    "status": "fehler",
    "fehler": "TikTok spam_risk_too_many_pending_share: spam_risk_too_many_pending_share"
   }
