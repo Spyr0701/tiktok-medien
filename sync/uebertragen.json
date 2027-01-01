@@ -1150,6 +1150,36 @@
    "format": "fotos",
    "am": "2027-01-01T17:10",
    "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18173380441419462": {
+   "art": "story",
+   "zeit": "2027-01-01T17:32:07+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4065158942736055130",
+   "publish_id": "p_inbox_url~v2.7725969663531943958",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2027-01-01T23:29",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18255167725313375": {
+   "art": "story",
+   "zeit": "2027-01-01T17:32:08+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4065158943818367388",
+   "publish_id": "p_inbox_url~v2.7725970150922553366",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2027-01-01T23:30",
+   "tiktok_status": "SEND_TO_USER_INBOX"
+  },
+  "18138818317801626": {
+   "art": "story",
+   "zeit": "2027-01-01T17:32:09+0000",
+   "link": "https://www.instagram.com/stories/ampullarium.app/4065158943600196805",
+   "publish_id": "p_inbox_url~v2.7725970277864097814",
+   "status": "fertig",
+   "format": "fotos",
+   "am": "2027-01-01T23:31",
+   "tiktok_status": "SEND_TO_USER_INBOX"
   }
  }
 }
