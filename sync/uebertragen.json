@@ -1144,8 +1144,12 @@
    "art": "story",
    "zeit": "2026-12-31T18:06:35+0000",
    "link": "https://www.instagram.com/stories/ampullarium.app/4064451489161699793",
-   "status": "fehler",
-   "fehler": "TikTok spam_risk_too_many_pending_share: spam_risk_too_many_pending_share"
+   "status": "fertig",
+   "fehler": "TikTok spam_risk_too_many_pending_share: spam_risk_too_many_pending_share",
+   "publish_id": "p_inbox_url~v2.7725872278394783766",
+   "format": "fotos",
+   "am": "2027-01-01T17:10",
+   "tiktok_status": "SEND_TO_USER_INBOX"
   }
  }
 }
